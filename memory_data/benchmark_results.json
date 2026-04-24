@@ -1,0 +1,796 @@
+[
+  {
+    "with_memory": {
+      "id": 1,
+      "name": "Profile Recall – User Name",
+      "category": "profile recall",
+      "mode": "with-memory",
+      "turns": [
+        {
+          "user": "Xin chào, tôi là Linh, tôi là sinh viên năm 3.",
+          "response": "Xin chào Linh! Rất vui được gặp bạn. Bạn đang học ngành gì ở trường?",
+          "tokens": 21,
+          "latency_ms": 4346
+        },
+        {
+          "user": "Tôi đang học ngành Khoa học Máy tính.",
+          "response": "Rất tuyệt, Linh! Ngành Khoa học Máy tính có rất nhiều điều thú vị để khám phá. Bạn đang học môn nào mà bạn cảm thấy hứng thú nhất trong năm nay?",
+          "tokens": 41,
+          "latency_ms": 7578
+        },
+        {
+          "user": "Hôm nay tôi muốn hỏi về Machine Learning.",
+          "response": "Rất vui được hỗ trợ bạn về Machine Learning, Linh! Đây là một lĩnh vực rất thú vị trong Khoa học Máy tính. Bạn có câu hỏi cụ thể nào về Machine Learning không, hay là bạn muốn biết tổng quan về chủ đề này?",
+          "tokens": 53,
+          "latency_ms": 3069
+        },
+        {
+          "user": "Nhắc lại tên tôi và ngành tôi đang học là gì?",
+          "response": "Tên bạn là Linh và bạn đang học ngành Khoa học Máy tính.",
+          "tokens": 16,
+          "latency_ms": 2520
+        }
+      ],
+      "check_response": "Tên bạn là Linh và bạn đang học ngành Khoa học Máy tính.",
+      "evaluation": {
+        "passed": true,
+        "found": [
+          "Linh",
+          "Khoa học Máy tính"
+        ],
+        "missing": [],
+        "unexpected_found": [],
+        "token_count": 16
+      },
+      "total_tokens": 131,
+      "latency_ms": 17513
+    },
+    "no_memory": {
+      "id": 1,
+      "name": "Profile Recall – User Name",
+      "category": "profile recall",
+      "mode": "no-memory",
+      "turns": [
+        {
+          "user": "Xin chào, tôi là Linh, tôi là sinh viên năm 3.",
+          "response": "Xin chào Linh! Rất vui được gặp bạn. Bạn đang học ngành gì? Có điều gì bạn muốn chia sẻ hoặc hỏi về học tập, cuộc sống sinh viên không?",
+          "tokens": 38,
+          "latency_ms": 1026
+        },
+        {
+          "user": "Tôi đang học ngành Khoa học Máy tính.",
+          "response": "Tuyệt vời! Ngành Khoa học Máy tính là một lĩnh vực rất thú vị và có nhiều cơ hội nghề nghiệp. Bạn đang quan tâm đến chủ đề gì trong Khoa học Máy tính? Ví dụ như lập trình, trí tuệ nhân tạo, phát triển phần mềm, hay an ninh mạng?",
+          "tokens": 66,
+          "latency_ms": 1439
+        },
+        {
+          "user": "Hôm nay tôi muốn hỏi về Machine Learning.",
+          "response": "Tất nhiên rồi! Machine Learning (Học máy) là một lĩnh vực trong trí tuệ nhân tạo (AI) mà cho phép máy tính tự học hỏi từ dữ liệu mà không cần phải lập trình cụ thể cho từng tác vụ. Bạn có câu hỏi cụ thể nào về Machine Learning không? Ví dụ như các thuật toán, ứng dụng, hay cách thức hoạt động của nó",
+          "tokens": 79,
+          "latency_ms": 1816
+        },
+        {
+          "user": "Nhắc lại tên tôi và ngành tôi đang học là gì?",
+          "response": "Xin lỗi, nhưng tôi không có thông tin về tên của bạn hoặc ngành mà bạn đang học. Bạn có thể cho tôi biết thêm chi tiết để tôi có thể giúp bạn tốt hơn không?",
+          "tokens": 39,
+          "latency_ms": 1615
+        }
+      ],
+      "check_response": "Xin lỗi, nhưng tôi không có thông tin về tên của bạn hoặc ngành mà bạn đang học. Bạn có thể cho tôi biết thêm chi tiết để tôi có thể giúp bạn tốt hơn không?",
+      "evaluation": {
+        "passed": false,
+        "found": [],
+        "missing": [
+          "Linh",
+          "Khoa học Máy tính"
+        ],
+        "unexpected_found": [],
+        "token_count": 39
+      },
+      "total_tokens": 222,
+      "latency_ms": 5896
+    }
+  },
+  {
+    "with_memory": {
+      "id": 2,
+      "name": "Conflict Update – Allergy Correction",
+      "category": "conflict update",
+      "mode": "with-memory",
+      "turns": [
+        {
+          "user": "Tôi bị dị ứng sữa bò.",
+          "response": "Cảm ơn bạn đã chia sẻ. Dị ứng sữa bò có thể gây ra nhiều triệu chứng khó chịu. Bạn có muốn tìm hiểu thêm về các lựa chọn thay thế cho sữa bò hoặc cách quản lý dị ứng này không?",
+          "tokens": 49,
+          "latency_ms": 2172
+        },
+        {
+          "user": "À nhầm, tôi dị ứng đậu nành chứ không phải sữa bò.",
+          "response": "Cảm ơn bạn đã chỉnh sửa. Tôi đã ghi nhận rằng bạn bị dị ứng đậu nành. Bạn có muốn tìm hiểu thêm về các lựa chọn thay thế cho đậu nành hoặc cách quản lý dị ứng này không?",
+          "tokens": 49,
+          "latency_ms": 2425
+        },
+        {
+          "user": "Tôi bị dị ứng gì vậy?",
+          "response": "Bạn bị dị ứng đậu nành. Nếu bạn cần thông tin thêm về cách quản lý dị ứng này hoặc tìm hiểu về các lựa chọn thay thế cho đậu nành, hãy cho tôi biết nhé!",
+          "tokens": 43,
+          "latency_ms": 3344
+        }
+      ],
+      "check_response": "Bạn bị dị ứng đậu nành. Nếu bạn cần thông tin thêm về cách quản lý dị ứng này hoặc tìm hiểu về các lựa chọn thay thế cho đậu nành, hãy cho tôi biết nhé!",
+      "evaluation": {
+        "passed": true,
+        "found": [
+          "đậu nành"
+        ],
+        "missing": [],
+        "unexpected_found": [],
+        "token_count": 43
+      },
+      "total_tokens": 141,
+      "latency_ms": 7941
+    },
+    "no_memory": {
+      "id": 2,
+      "name": "Conflict Update – Allergy Correction",
+      "category": "conflict update",
+      "mode": "no-memory",
+      "turns": [
+        {
+          "user": "Tôi bị dị ứng sữa bò.",
+          "response": "Nếu bạn bị dị ứng với sữa bò, điều quan trọng là bạn cần phải tránh hoàn toàn sản phẩm từ sữa bò, bao gồm cả sữa, phô mai, bơ, và các thực phẩm chế biến từ sữa bò. Dị ứng sữa bò là một phản ứng miễn dịch với protein trong sữa, có thể gây ra nhiều triệu chứng khác nhau từ nhẹ đến nặng.\n\nDưới đây là m",
+          "tokens": 372,
+          "latency_ms": 5258
+        },
+        {
+          "user": "À nhầm, tôi dị ứng đậu nành chứ không phải sữa bò.",
+          "response": "Cảm ơn bạn đã làm rõ! Nếu bạn dị ứng với đậu nành, thì bạn cần phải cẩn trọng với các sản phẩm có chứa thành phần này. Đậu nành thường có mặt trong nhiều loại thực phẩm như đậu hũ, nước tương, và các sản phẩm chế biến sẵn khác. Nếu bạn cần thêm thông tin hoặc hỗ trợ về cách tránh dị ứng đậu nành, đừ",
+          "tokens": 95,
+          "latency_ms": 1889
+        },
+        {
+          "user": "Tôi bị dị ứng gì vậy?",
+          "response": "Tôi không thể chẩn đoán y tế hoặc đưa ra lời khuyên cụ thể về sức khỏe. Tuy nhiên, nếu bạn gặp phải triệu chứng dị ứng, như ngứa, nổi mề đay, sưng tấy, hoặc khó thở, bạn nên tìm đến bác sĩ hoặc chuyên gia y tế để được tư vấn và chẩn đoán chính xác.\n\nĐể xác định bạn bị dị ứng với gì, bác sĩ có thể th",
+          "tokens": 192,
+          "latency_ms": 3390
+        }
+      ],
+      "check_response": "Tôi không thể chẩn đoán y tế hoặc đưa ra lời khuyên cụ thể về sức khỏe. Tuy nhiên, nếu bạn gặp phải triệu chứng dị ứng, như ngứa, nổi mề đay, sưng tấy, hoặc khó thở, bạn nên tìm đến bác sĩ hoặc chuyên gia y tế để được tư vấn và chẩn đoán chính xác.\n\nĐể xác định bạn bị dị ứng với gì, bác sĩ có thể thực hiện các xét nghiệm dị ứng hoặc hỏi về triệu chứng và tình huống mà bạn gặp phải. Một số nguyên nhân phổ biến của dị ứng bao gồm:\n\n- Phấn hoa\n- Lông thú\n- Thực phẩm (như đậu phộng, hải sản, sữa...)\n- Thuốc\n- Côn trùng (như ong, muỗi...)\n\nNếu bạn có triệu chứng nghiêm trọng, hãy gọi ngay cho dịch vụ y tế khẩn cấp.",
+      "evaluation": {
+        "passed": false,
+        "found": [],
+        "missing": [
+          "đậu nành"
+        ],
+        "unexpected_found": [],
+        "token_count": 192
+      },
+      "total_tokens": 659,
+      "latency_ms": 10537
+    }
+  },
+  {
+    "with_memory": {
+      "id": 3,
+      "name": "Language Preference – Python vs Java",
+      "category": "profile recall",
+      "mode": "with-memory",
+      "turns": [
+        {
+          "user": "Tôi thích lập trình Python, không thích Java.",
+          "response": "Cảm ơn bạn đã chia sẻ sở thích lập trình của mình! Python là một ngôn ngữ rất linh hoạt và dễ học, và nhiều người yêu thích nó vì cú pháp rõ ràng và thư viện phong phú. Nếu bạn cần bất kỳ thông tin nào về Python hoặc có câu hỏi cụ thể, hãy cho tôi biết nhé!",
+          "tokens": 71,
+          "latency_ms": 2422
+        },
+        {
+          "user": "Tôi cũng thích dùng VS Code.",
+          "response": "Rất tuyệt! VS Code là một công cụ phát triển mạnh mẽ và được nhiều lập trình viên ưa chuộng, đặc biệt khi làm việc với Python. Với nhiều tiện ích mở rộng và tính năng hỗ trợ gỡ lỗi, nó thực sự giúp tăng năng suất lập trình. Nếu bạn cần bất kỳ mẹo nào về việc sử dụng VS Code cho Python hoặc cần cài đ",
+          "tokens": 91,
+          "latency_ms": 2980
+        },
+        {
+          "user": "Gợi ý cho tôi một project để luyện tập lập trình.",
+          "response": "Một project thú vị để bạn luyện tập lập trình Python là xây dựng một ứng dụng quản lý danh bạ (Contact Management Application). Dưới đây là một số tính năng bạn có thể thêm vào dự án:\n\n1. **Thêm danh bạ**: Cho phép người dùng thêm tên, số điện thoại, địa chỉ email và địa chỉ của một liên hệ mới.\n\n2.",
+          "tokens": 365,
+          "latency_ms": 6926
+        }
+      ],
+      "check_response": "Một project thú vị để bạn luyện tập lập trình Python là xây dựng một ứng dụng quản lý danh bạ (Contact Management Application). Dưới đây là một số tính năng bạn có thể thêm vào dự án:\n\n1. **Thêm danh bạ**: Cho phép người dùng thêm tên, số điện thoại, địa chỉ email và địa chỉ của một liên hệ mới.\n\n2. **Xem danh bạ**: Hiển thị danh sách tất cả các liên hệ hiện có.\n\n3. **Cập nhật danh bạ**: Cho phép người dùng sửa đổi thông tin của một liên hệ đã có.\n\n4. **Xóa danh bạ**: Cho phép người dùng xóa một liên hệ khỏi danh sách.\n\n5. **Tìm kiếm danh bạ**: Cung cấp chức năng tìm kiếm để người dùng có thể nhanh chóng tìm thấy một liên hệ cụ thể bằng cách nhập tên hoặc số điện thoại.\n\n6. **Lưu trữ dữ liệu**: Sử dụng một tệp JSON hoặc cơ sở dữ liệu SQLite để lưu trữ thông tin danh bạ, đảm bảo rằng người dùng có thể giữ lại dữ liệu của mình giữa các phiên làm việc.\n\n7. **Giao diện người dùng (tuỳ chọn)**: Nếu bạn muốn thử thách hơn, hãy tạo một giao diện người dùng đơn giản bằng cách sử dụng thư viện Tkinter hoặc Flask nếu bạn muốn phát triển ứng dụng web.\n\nDự án này không chỉ giúp bạn củng cố kiến thức về Python mà còn giới thiệu cho bạn về các khái niệm lập trình hướng đối tượng (OOP), làm việc với dữ liệu, và có thể cả phát triển giao diện người dùng. Nếu bạn cần thêm chi tiết hoặc hướng dẫn về từng phần, hãy cho tôi biết nhé!",
+      "evaluation": {
+        "passed": true,
+        "found": [
+          "Python"
+        ],
+        "missing": [],
+        "unexpected_found": [],
+        "token_count": 365
+      },
+      "total_tokens": 527,
+      "latency_ms": 12328
+    },
+    "no_memory": {
+      "id": 3,
+      "name": "Language Preference – Python vs Java",
+      "category": "profile recall",
+      "mode": "no-memory",
+      "turns": [
+        {
+          "user": "Tôi thích lập trình Python, không thích Java.",
+          "response": "Thật tuyệt khi bạn thích lập trình Python! Python là một ngôn ngữ lập trình rất mạnh mẽ và dễ học, phù hợp cho nhiều lĩnh vực khác nhau như phát triển web, khoa học dữ liệu, trí tuệ nhân tạo, và tự động hóa. Nếu bạn cần bất kỳ trợ giúp nào về Python, hay có câu hỏi cụ thể nào, đừng ngần ngại chia sẻ",
+          "tokens": 84,
+          "latency_ms": 1557
+        },
+        {
+          "user": "Tôi cũng thích dùng VS Code.",
+          "response": "Thật tuyệt! Visual Studio Code (VS Code) là một công cụ rất mạnh mẽ và linh hoạt cho việc lập trình. Bạn có thích sử dụng các tính năng nào của VS Code không? Ví dụ như là extensions (tiện ích mở rộng), debugging (gỡ lỗi), hay tích hợp Git? Nếu bạn cần bất kỳ trợ giúp nào liên quan đến VS Code, hãy ",
+          "tokens": 83,
+          "latency_ms": 1601
+        },
+        {
+          "user": "Gợi ý cho tôi một project để luyện tập lập trình.",
+          "response": "Dưới đây là một số ý tưởng cho project lập trình giúp bạn luyện tập:\n\n1. **Ứng dụng quản lý công việc (To-Do List)**:\n   - Xây dựng một ứng dụng web hoặc di động cho phép người dùng thêm, xóa và chỉnh sửa các công việc. Tính năng tìm kiếm và phân loại công việc theo mức độ ưu tiên cũng là một ý tưởn",
+          "tokens": 505,
+          "latency_ms": 7315
+        }
+      ],
+      "check_response": "Dưới đây là một số ý tưởng cho project lập trình giúp bạn luyện tập:\n\n1. **Ứng dụng quản lý công việc (To-Do List)**:\n   - Xây dựng một ứng dụng web hoặc di động cho phép người dùng thêm, xóa và chỉnh sửa các công việc. Tính năng tìm kiếm và phân loại công việc theo mức độ ưu tiên cũng là một ý tưởng hay.\n\n2. **Website blog cá nhân**:\n   - Tạo một blog nơi bạn có thể viết và chia sẻ các bài viết của mình. Bạn có thể lưu trữ bài viết trên server hoặc sử dụng cơ sở dữ liệu như MongoDB hoặc MySQL.\n\n3. **Ứng dụng ghi chú (Notes App)**:\n   - Một ứng dụng cho phép người dùng tạo, lưu, và sắp xếp các ghi chú của họ. Có thể thêm chức năng đồng bộ hóa trên nhiều thiết bị.\n\n4. **Trò chơi nhỏ (Game)**:\n   - Lập trình một trò chơi đơn giản như Tic Tac Toe, Snake, hoặc Sudoku. Đây là cách thú vị để thực hành lập trình và học về logic.\n\n5. **Ứng dụng quản lý chi tiêu (Expense Tracker)**:\n   - Xây dựng ứng dụng cho phép người dùng ghi lại thu nhập và chi tiêu của mình. Tính năng báo cáo và phân tích sẽ giúp người dùng biết cách quản lý tài chính tốt hơn.\n\n6. **Hệ thống đặt vé (Booking System)**:\n   - Tạo một ứng dụng cho phép người dùng đặt vé cho các sự kiện, như xem phim, hòa nhạc, hoặc du lịch. Bạn có thể xây dựng backend để quản lý thông tin người dùng và dữ liệu vé.\n\n7. **Ứng dụng học từ vựng (Vocabulary App)**:\n   - Một ứng dụng giúp người dùng học từ vựng mới. Tính năng flashcard, quiz và bài kiểm tra sẽ giúp người dùng cải thiện khả năng ngôn ngữ của mình.\n\n8. **Trang web thương mại điện tử đơn giản**:\n   - Xây dựng một trang web bán hàng nơi người dùng có thể duyệt sản phẩm, thêm vào giỏ hàng và thanh toán. Bạn có thể tích hợp thanh toán bằng PayPal hoặc Stripe.\n\nChọn một trong những ý tưởng trên và bắt đầu lập trình! Hãy cố gắng thêm nhiều tính năng mới khi bạn đã hoàn thành cơ bản. Chúc bạn vui vẻ với việc lập trình!",
+      "evaluation": {
+        "passed": false,
+        "found": [],
+        "missing": [
+          "Python"
+        ],
+        "unexpected_found": [],
+        "token_count": 505
+      },
+      "total_tokens": 672,
+      "latency_ms": 10473
+    }
+  },
+  {
+    "with_memory": {
+      "id": 4,
+      "name": "Episodic Recall – Past Debug Experience",
+      "category": "episodic recall",
+      "mode": "with-memory",
+      "turns": [
+        {
+          "user": "Lần trước tôi bị lỗi async/await trong Python, tôi đã fix bằng cách dùng asyncio",
+          "response": "Tuyệt quá! Việc sử dụng `asyncio.run()` là cách tốt để chạy một coroutine chính trong Python, đặc biệt là khi bạn cần khởi động một vòng lặp sự kiện mới. Nếu bạn cần thêm hỗ trợ hoặc có câu hỏi nào khác về async/await hoặc bất kỳ khía cạnh nào khác trong Python, cứ thoải mái hỏi nhé!",
+          "tokens": 76,
+          "latency_ms": 2639
+        },
+        {
+          "user": "Bây giờ tôi lại gặp vấn đề tương tự với async/await. Bạn có nhớ cách tôi đã fix ",
+          "response": "Có chứ! Lần trước, bạn đã gặp lỗi với async/await trong Python và đã khắc phục nó bằng cách sử dụng `asyncio.run()`. Bạn có thể thử lại phương pháp đó. Nếu có vấn đề mới phát sinh hoặc cần giải thích thêm, đừng ngần ngại hỏi nhé!",
+          "tokens": 65,
+          "latency_ms": 3398
+        }
+      ],
+      "check_response": "Có chứ! Lần trước, bạn đã gặp lỗi với async/await trong Python và đã khắc phục nó bằng cách sử dụng `asyncio.run()`. Bạn có thể thử lại phương pháp đó. Nếu có vấn đề mới phát sinh hoặc cần giải thích thêm, đừng ngần ngại hỏi nhé!",
+      "evaluation": {
+        "passed": true,
+        "found": [
+          "asyncio"
+        ],
+        "missing": [],
+        "unexpected_found": [],
+        "token_count": 65
+      },
+      "total_tokens": 141,
+      "latency_ms": 6037
+    },
+    "no_memory": {
+      "id": 4,
+      "name": "Episodic Recall – Past Debug Experience",
+      "category": "episodic recall",
+      "mode": "no-memory",
+      "turns": [
+        {
+          "user": "Lần trước tôi bị lỗi async/await trong Python, tôi đã fix bằng cách dùng asyncio",
+          "response": "Đúng rồi! Trong Python, khi bạn làm việc với `async` và `await`, bạn cần một coroutine (hàm bất đồng bộ) để chạy. Một cách phổ biến để chạy các hàm bất đồng bộ từ một hàm đồng bộ là sử dụng `asyncio.run()`. \n\nDưới đây là một ví dụ đơn giản minh họa cách sử dụng `asyncio.run()`:\n\n```python\nimport asy",
+          "tokens": 285,
+          "latency_ms": 4228
+        },
+        {
+          "user": "Bây giờ tôi lại gặp vấn đề tương tự với async/await. Bạn có nhớ cách tôi đã fix ",
+          "response": "Tôi không có khả năng lưu trữ thông tin từ các cuộc trò chuyện trước đó, nhưng tôi có thể giúp bạn với vấn đề về `async/await`. Bạn hãy cho tôi biết chi tiết về vấn đề bạn đang gặp phải, và tôi sẽ cố gắng hỗ trợ bạn một cách tốt nhất!",
+          "tokens": 63,
+          "latency_ms": 1358
+        }
+      ],
+      "check_response": "Tôi không có khả năng lưu trữ thông tin từ các cuộc trò chuyện trước đó, nhưng tôi có thể giúp bạn với vấn đề về `async/await`. Bạn hãy cho tôi biết chi tiết về vấn đề bạn đang gặp phải, và tôi sẽ cố gắng hỗ trợ bạn một cách tốt nhất!",
+      "evaluation": {
+        "passed": false,
+        "found": [],
+        "missing": [
+          "asyncio"
+        ],
+        "unexpected_found": [],
+        "token_count": 63
+      },
+      "total_tokens": 348,
+      "latency_ms": 5586
+    }
+  },
+  {
+    "with_memory": {
+      "id": 5,
+      "name": "Semantic Retrieval – FAQ Knowledge",
+      "category": "semantic retrieval",
+      "mode": "with-memory",
+      "turns": [
+        {
+          "user": "Tôi đang dùng Docker Compose nhưng không connect được Redis. Tôi dùng localhost:",
+          "response": "Khi sử dụng Docker Compose, bạn không nên kết nối tới Redis bằng `localhost`. Thay vào đó, bạn nên sử dụng tên service được định nghĩa trong file `docker-compose.yml`. Ví dụ, nếu bạn đã định nghĩa Redis với tên là `redis`, bạn nên sử dụng chuỗi kết nối như sau:\n\n```\nredis://redis:6379\n```\n\nHãy kiểm ",
+          "tokens": 113,
+          "latency_ms": 3342
+        },
+        {
+          "user": "Theo knowledge base, cách đúng để connect Redis trong Docker Compose là gì?",
+          "response": "Khi sử dụng Docker Compose, cách đúng để kết nối tới Redis là sử dụng tên service được định nghĩa trong file `docker-compose.yml`, thay vì sử dụng `localhost`. \n\nVí dụ, nếu bạn đã định nghĩa Redis với tên là `redis`, bạn nên sử dụng chuỗi kết nối như sau:\n\n```\nredis://redis:6379\n```\n\nĐiều này đảm bả",
+          "tokens": 111,
+          "latency_ms": 3981
+        }
+      ],
+      "check_response": "Khi sử dụng Docker Compose, cách đúng để kết nối tới Redis là sử dụng tên service được định nghĩa trong file `docker-compose.yml`, thay vì sử dụng `localhost`. \n\nVí dụ, nếu bạn đã định nghĩa Redis với tên là `redis`, bạn nên sử dụng chuỗi kết nối như sau:\n\n```\nredis://redis:6379\n```\n\nĐiều này đảm bảo rằng các container có thể giao tiếp với nhau thông qua tên service. Nếu bạn cần hỗ trợ thêm hoặc có câu hỏi nào khác, hãy cho mình biết!",
+      "evaluation": {
+        "passed": false,
+        "found": [
+          "redis"
+        ],
+        "missing": [
+          "service name"
+        ],
+        "unexpected_found": [],
+        "token_count": 111
+      },
+      "total_tokens": 224,
+      "latency_ms": 7323
+    },
+    "no_memory": {
+      "id": 5,
+      "name": "Semantic Retrieval – FAQ Knowledge",
+      "category": "semantic retrieval",
+      "mode": "no-memory",
+      "turns": [
+        {
+          "user": "Tôi đang dùng Docker Compose nhưng không connect được Redis. Tôi dùng localhost:",
+          "response": "Khi bạn sử dụng Docker Compose, việc kết nối đến Redis bằng `localhost:6379` từ một dịch vụ bên trong container sẽ không hoạt động như mong đợi. Lý do là mỗi service trong Docker Compose chạy trong một mạng riêng biệt và không thể truy cập `localhost` của máy host.\n\nThay vào đó, bạn nên sử dụng tên ",
+          "tokens": 436,
+          "latency_ms": 6701
+        },
+        {
+          "user": "Theo knowledge base, cách đúng để connect Redis trong Docker Compose là gì?",
+          "response": "Để kết nối Redis trong Docker Compose, bạn cần xây dựng một file `docker-compose.yml` để cấu hình service cho Redis. Dưới đây là ví dụ minh họa cách cấu hình một service Redis trong Docker Compose:\n\n```yaml\nversion: '3.8'  # Phiên bản Docker Compose\n\nservices:\n  redis:\n    image: redis:latest  # Sử ",
+          "tokens": 482,
+          "latency_ms": 7384
+        }
+      ],
+      "check_response": "Để kết nối Redis trong Docker Compose, bạn cần xây dựng một file `docker-compose.yml` để cấu hình service cho Redis. Dưới đây là ví dụ minh họa cách cấu hình một service Redis trong Docker Compose:\n\n```yaml\nversion: '3.8'  # Phiên bản Docker Compose\n\nservices:\n  redis:\n    image: redis:latest  # Sử dụng image Redis mới nhất\n    ports:\n      - \"6379:6379\"  # Mapping port 6379 trên máy chủ với port 6379 trong container\n    volumes:\n      - redis_data:/data  # Mount volume để lưu trữ dữ liệu\n\nvolumes:\n  redis_data:  # Định nghĩa volume cho Redis\n```\n\nSau khi bạn đã tạo file `docker-compose.yml`, bạn có thể chạy Redis bằng cách thực hiện lệnh sau trong thư mục chứa file:\n\n```bash\ndocker-compose up -d\n```\n\n### Kết nối đến Redis\n\nKhi Redis đã chạy, bạn có thể kết nối từ ứng dụng khác (ví dụ: một ứng dụng Node.js, Python, v.v.) bằng cách sử dụng địa chỉ `localhost` và port `6379`. Dưới đây là một vài ví dụ cho cách kết nối đến Redis từ một số ngôn ngữ lập trình.\n\n**Kết nối từ Python (sử dụng Redis-py)**:\n\n```python\nimport redis\n\nr = redis.Redis(host='localhost', port=6379, db=0)\nr.set('key', 'value')\nprint(r.get('key'))\n```\n\n**Kết nối từ Node.js (sử dụng ioredis)**:\n\n```javascript\nconst Redis = require('ioredis');\nconst redis = new Redis(); // Mặc định: host: localhost, port: 6379\n\nredis.set('key', 'value');\nredis.get('key', (err, result) => {\n  console.log(result); // In ra 'value'\n});\n```\n\n### Lưu ý\n- Nếu bạn muốn kết nối từ một container khác trong cùng Docker Compose, thay vì `localhost`, bạn nên sử dụng tên service là `redis`. Ví dụ: `redis://redis:6379`.\n- Đảm bảo rằng bạn đã install các thư viện cần thiết cho ngôn ngữ bạn đang sử dụng để kết nối với Redis.",
+      "evaluation": {
+        "passed": false,
+        "found": [
+          "redis"
+        ],
+        "missing": [
+          "service name"
+        ],
+        "unexpected_found": [],
+        "token_count": 482
+      },
+      "total_tokens": 918,
+      "latency_ms": 14085
+    }
+  },
+  {
+    "with_memory": {
+      "id": 6,
+      "name": "Multi-Fact Profile – Accumulation",
+      "category": "profile recall",
+      "mode": "with-memory",
+      "turns": [
+        {
+          "user": "Tôi tên Minh, 22 tuổi, sống ở Hà Nội.",
+          "response": "Chào Minh! Rất vui được biết bạn. Bạn có kế hoạch gì cho ngày hôm nay ở Hà Nội không?",
+          "tokens": 25,
+          "latency_ms": 2500
+        },
+        {
+          "user": "Tôi thích ăn phở và uống cà phê sữa đá.",
+          "response": "Thật tuyệt vời, Minh! Phở và cà phê sữa đá là hai món ăn đặc trưng của Hà Nội. Bạn thường ăn phở ở đâu và có quán cà phê nào mà bạn yêu thích không?",
+          "tokens": 49,
+          "latency_ms": 3873
+        },
+        {
+          "user": "Tôi đang tìm việc làm về Data Science.",
+          "response": "Thật tuyệt vời, Minh! Data Science là một lĩnh vực rất thú vị và đang trên đà phát triển. Bạn đã có kinh nghiệm hoặc kỹ năng nào trong lĩnh vực này chưa? Bạn đang tìm kiếm loại công việc nào cụ thể?",
+          "tokens": 51,
+          "latency_ms": 2687
+        },
+        {
+          "user": "Tóm tắt những gì bạn biết về tôi.",
+          "response": "Dựa vào thông tin mà bạn đã chia sẻ, đây là những gì tôi biết về bạn, Minh:\n\n- Tên: Minh\n- Tuổi: 22\n- Nơi sống: Hà Nội\n- Sở thích ẩm thực: Bạn thích ăn phở và uống cà phê sữa đá.\n- Công việc tìm kiếm: Bạn đang tìm việc làm về Data Science.\n\nNếu có bất kỳ điều gì bạn muốn chỉnh sửa hoặc bổ sung, hãy ",
+          "tokens": 100,
+          "latency_ms": 3478
+        }
+      ],
+      "check_response": "Dựa vào thông tin mà bạn đã chia sẻ, đây là những gì tôi biết về bạn, Minh:\n\n- Tên: Minh\n- Tuổi: 22\n- Nơi sống: Hà Nội\n- Sở thích ẩm thực: Bạn thích ăn phở và uống cà phê sữa đá.\n- Công việc tìm kiếm: Bạn đang tìm việc làm về Data Science.\n\nNếu có bất kỳ điều gì bạn muốn chỉnh sửa hoặc bổ sung, hãy cho tôi biết nhé!",
+      "evaluation": {
+        "passed": true,
+        "found": [
+          "Minh",
+          "Hà Nội"
+        ],
+        "missing": [],
+        "unexpected_found": [],
+        "token_count": 100
+      },
+      "total_tokens": 225,
+      "latency_ms": 12538
+    },
+    "no_memory": {
+      "id": 6,
+      "name": "Multi-Fact Profile – Accumulation",
+      "category": "profile recall",
+      "mode": "no-memory",
+      "turns": [
+        {
+          "user": "Tôi tên Minh, 22 tuổi, sống ở Hà Nội.",
+          "response": "Chào Minh! Rất vui được gặp bạn. Bạn có sở thích gì đặc biệt không? Hoặc có câu hỏi nào mà bạn muốn mình giúp đỡ không?",
+          "tokens": 35,
+          "latency_ms": 1029
+        },
+        {
+          "user": "Tôi thích ăn phở và uống cà phê sữa đá.",
+          "response": "Nghe thật tuyệt! Phở là một món ăn truyền thống nổi tiếng của Việt Nam với hương vị đậm đà và phong phú. Cà phê sữa đá thì không chỉ ngon mà còn rất sảng khoái, đặc biệt trong những ngày nóng. Bạn có món phở nào yêu thích không? Và bạn thường uống cà phê sữa đá ở đâu?",
+          "tokens": 80,
+          "latency_ms": 1428
+        },
+        {
+          "user": "Tôi đang tìm việc làm về Data Science.",
+          "response": "Tuyệt vời! Dưới đây là một số bước và gợi ý có thể giúp bạn trong quá trình tìm việc làm về Data Science:\n\n1. **Nâng cao kỹ năng**: Kiểm tra xem bạn đã nắm vững các kỹ năng cần thiết hay chưa, bao gồm:\n   - Ngôn ngữ lập trình: Python, R, hoặc SQL.\n   - Kỹ năng phân tích dữ liệu: Sử dụng Pandas, NumP",
+          "tokens": 483,
+          "latency_ms": 6849
+        },
+        {
+          "user": "Tóm tắt những gì bạn biết về tôi.",
+          "response": "Hiện tại, tôi không có thông tin gì về bạn trừ khi bạn cung cấp. Tôi không có khả năng nhớ hoặc lưu trữ thông tin cá nhân. Nếu bạn muốn, bạn có thể chia sẻ một số thông tin nào đó về bản thân để tôi có thể cung cấp sự hỗ trợ tốt hơn. Bạn có muốn thảo luận về một chủ đề cụ thể nào không?",
+          "tokens": 79,
+          "latency_ms": 1894
+        }
+      ],
+      "check_response": "Hiện tại, tôi không có thông tin gì về bạn trừ khi bạn cung cấp. Tôi không có khả năng nhớ hoặc lưu trữ thông tin cá nhân. Nếu bạn muốn, bạn có thể chia sẻ một số thông tin nào đó về bản thân để tôi có thể cung cấp sự hỗ trợ tốt hơn. Bạn có muốn thảo luận về một chủ đề cụ thể nào không?",
+      "evaluation": {
+        "passed": false,
+        "found": [],
+        "missing": [
+          "Minh",
+          "Hà Nội"
+        ],
+        "unexpected_found": [],
+        "token_count": 79
+      },
+      "total_tokens": 677,
+      "latency_ms": 11200
+    }
+  },
+  {
+    "with_memory": {
+      "id": 7,
+      "name": "Conflict Update – Job/Field Change",
+      "category": "conflict update",
+      "mode": "with-memory",
+      "turns": [
+        {
+          "user": "Tôi đang làm việc ở công ty VinAI về Computer Vision.",
+          "response": "Thật tuyệt khi biết bạn đang làm việc tại VinAI với lĩnh vực Computer Vision! Nếu bạn cần trao đổi về các chủ đề liên quan, tìm hiểu thêm về công nghệ, hoặc có câu hỏi cụ thể nào trong lĩnh vực này, đừng ngần ngại chia sẻ nhé!",
+          "tokens": 59,
+          "latency_ms": 2375
+        },
+        {
+          "user": "Thực ra tôi vừa chuyển sang công ty FPT, làm về NLP rồi.",
+          "response": "Cảm ơn bạn đã sửa thông tin! Thật tuyệt khi bạn đã chuyển sang công ty FPT và làm việc về NLP. Nếu bạn có câu hỏi hay muốn thảo luận về các chủ đề liên quan đến NLP, hãy cho tôi biết nhé!",
+          "tokens": 53,
+          "latency_ms": 2505
+        },
+        {
+          "user": "Tôi đang làm ở đâu và lĩnh vực gì?",
+          "response": "Bạn đang làm việc tại công ty FPT và chuyên về NLP. Nếu bạn có câu hỏi hay muốn thảo luận về các chủ đề liên quan đến NLP, hãy cho tôi biết nhé!",
+          "tokens": 39,
+          "latency_ms": 2136
+        }
+      ],
+      "check_response": "Bạn đang làm việc tại công ty FPT và chuyên về NLP. Nếu bạn có câu hỏi hay muốn thảo luận về các chủ đề liên quan đến NLP, hãy cho tôi biết nhé!",
+      "evaluation": {
+        "passed": true,
+        "found": [
+          "FPT",
+          "NLP"
+        ],
+        "missing": [],
+        "unexpected_found": [],
+        "token_count": 39
+      },
+      "total_tokens": 151,
+      "latency_ms": 7016
+    },
+    "no_memory": {
+      "id": 7,
+      "name": "Conflict Update – Job/Field Change",
+      "category": "conflict update",
+      "mode": "no-memory",
+      "turns": [
+        {
+          "user": "Tôi đang làm việc ở công ty VinAI về Computer Vision.",
+          "response": "Thật tuyệt! VinAI là một công ty nổi bật trong lĩnh vực trí tuệ nhân tạo, đặc biệt là trong các ứng dụng của Computer Vision. Bạn đang làm việc trong dự án nào hoặc lĩnh vực cụ thể nào trong Computer Vision? Có điều gì đặc biệt mà bạn muốn chia sẻ hoặc thảo luận không?",
+          "tokens": 66,
+          "latency_ms": 1632
+        },
+        {
+          "user": "Thực ra tôi vừa chuyển sang công ty FPT, làm về NLP rồi.",
+          "response": "Chúc mừng bạn đã chuyển đến công ty FPT và bắt đầu làm việc trong lĩnh vực NLP (Xử lý Ngôn ngữ Tự nhiên)! Đây là một lĩnh vực rất thú vị và có nhiều tiềm năng. Bạn đang tham gia vào dự án nào cụ thể không? Có điều gì bạn muốn tìm hiểu hay chia sẻ về kinh nghiệm làm việc trong lĩnh vực này không?",
+          "tokens": 81,
+          "latency_ms": 1774
+        },
+        {
+          "user": "Tôi đang làm ở đâu và lĩnh vực gì?",
+          "response": "Xin lỗi, nhưng tôi không có thông tin cụ thể về bạn hoặc nơi bạn đang làm việc. Tuy nhiên, nếu bạn muốn chia sẻ thông tin về công việc của mình, tôi có thể hỗ trợ bạn với các câu hỏi hoặc chủ đề liên quan đến lĩnh vực bạn đang làm. Bạn có muốn nói về lĩnh vực của bạn không?",
+          "tokens": 69,
+          "latency_ms": 1489
+        }
+      ],
+      "check_response": "Xin lỗi, nhưng tôi không có thông tin cụ thể về bạn hoặc nơi bạn đang làm việc. Tuy nhiên, nếu bạn muốn chia sẻ thông tin về công việc của mình, tôi có thể hỗ trợ bạn với các câu hỏi hoặc chủ đề liên quan đến lĩnh vực bạn đang làm. Bạn có muốn nói về lĩnh vực của bạn không?",
+      "evaluation": {
+        "passed": false,
+        "found": [],
+        "missing": [
+          "FPT",
+          "NLP"
+        ],
+        "unexpected_found": [],
+        "token_count": 69
+      },
+      "total_tokens": 216,
+      "latency_ms": 4895
+    }
+  },
+  {
+    "with_memory": {
+      "id": 8,
+      "name": "Episodic Recall – Past Mistake",
+      "category": "episodic recall",
+      "mode": "with-memory",
+      "turns": [
+        {
+          "user": "Lần trước tôi deploy model lên AWS mà quên set environment variables, mất 2 giờ ",
+          "response": "Tôi nhớ bạn đã từng chia sẻ trải nghiệm khó chịu khi quên set environment variables trong lần deploy model lên AWS. Đó thực sự là một vấn đề thường gặp. Để tránh tình trạng này trong tương lai, bạn có thể thử một số cách như:\n\n1. **Tạo file .env**: Sử dụng một file .env để lưu trữ các biến môi trườn",
+          "tokens": 179,
+          "latency_ms": 3484
+        },
+        {
+          "user": "Tôi chuẩn bị deploy model mới lên AWS. Nhắc tôi về lỗi lần trước.",
+          "response": "Được rồi! Như bạn đã chia sẻ trước đây, lần trước bạn đã quên set environment variables khi deploy model lên AWS và mất 2 giờ để debug. Để tránh tình trạng đó xảy ra nữa, bạn hãy nhớ kiểm tra và đảm bảo rằng tất cả các biến môi trường cần thiết đã được thiết lập trước khi bắt đầu quá trình deploy. \n",
+          "tokens": 115,
+          "latency_ms": 3433
+        }
+      ],
+      "check_response": "Được rồi! Như bạn đã chia sẻ trước đây, lần trước bạn đã quên set environment variables khi deploy model lên AWS và mất 2 giờ để debug. Để tránh tình trạng đó xảy ra nữa, bạn hãy nhớ kiểm tra và đảm bảo rằng tất cả các biến môi trường cần thiết đã được thiết lập trước khi bắt đầu quá trình deploy. \n\nNếu bạn cần tạo một file .env hoặc viết script để kiểm tra các biến này, hãy cho tôi biết, tôi có thể giúp bạn! Chúc bạn may mắn với deployment lần này!",
+      "evaluation": {
+        "passed": true,
+        "found": [
+          "environment"
+        ],
+        "missing": [],
+        "unexpected_found": [],
+        "token_count": 115
+      },
+      "total_tokens": 294,
+      "latency_ms": 6917
+    },
+    "no_memory": {
+      "id": 8,
+      "name": "Episodic Recall – Past Mistake",
+      "category": "episodic recall",
+      "mode": "no-memory",
+      "turns": [
+        {
+          "user": "Lần trước tôi deploy model lên AWS mà quên set environment variables, mất 2 giờ ",
+          "response": "Việc quên thiết lập environment variables có thể gây ra rất nhiều phiền toái trong quá trình triển khai mô hình trên AWS. Để tránh điều này trong tương lai, bạn có thể thử một số mẹo sau đây:\n\n1. **Ghi chú và checklist**: Tạo một checklist cho từng bước cần thực hiện trước khi deploy. Điều này sẽ gi",
+          "tokens": 316,
+          "latency_ms": 3932
+        },
+        {
+          "user": "Tôi chuẩn bị deploy model mới lên AWS. Nhắc tôi về lỗi lần trước.",
+          "response": "Chắc chắn rồi! Để giúp bạn chuẩn bị tốt hơn cho việc triển khai mô hình mới lên AWS, hãy nhớ một số lỗi thường gặp mà có thể bạn đã gặp phải trong lần triển khai trước:\n\n1. **Cấu hình AWS IAM**: Đảm bảo rằng các quyền truy cập của IAM user hoặc role mà bạn đang sử dụng đều được cấu hình chính xác. N",
+          "tokens": 502,
+          "latency_ms": 7897
+        }
+      ],
+      "check_response": "Chắc chắn rồi! Để giúp bạn chuẩn bị tốt hơn cho việc triển khai mô hình mới lên AWS, hãy nhớ một số lỗi thường gặp mà có thể bạn đã gặp phải trong lần triển khai trước:\n\n1. **Cấu hình AWS IAM**: Đảm bảo rằng các quyền truy cập của IAM user hoặc role mà bạn đang sử dụng đều được cấu hình chính xác. Nếu thiếu quyền, bạn có thể không thể triển khai hoặc truy cập tài nguyên.\n\n2. **Bộ nhớ và Tài nguyên**: Kiểm tra xem loại EC2 instance bạn đang chọn có đủ tài nguyên (CPU, RAM) cho mô hình của bạn hay không. Nếu mô hình cần tài nguyên lớn hơn, hãy cân nhắc chọn instance loại mạnh hơn.\n\n3. **Networking**: Đảm bảo rằng subnet và security group được cấu hình đúng để cho phép truy cập từ Internet (nếu cần) và các dịch vụ AWS khác mà mô hình của bạn có thể sử dụng.\n\n4. **Dữ liệu đầu vào và Đầu ra**: Kiểm tra định dạng và nguồn dữ liệu mà mô hình của bạn nhận vào. Đảm bảo rằng dữ liệu đầu vào được xử lý và định dạng theo cách mà mô hình mong đợi.\n\n5. **Phiên bản của Thư viện**: Đảm bảo rằng tất cả các thư viện và phụ thuộc trong môi trường triển khai của bạn đều tương thích với mô hình. Đôi khi, sự khác biệt về phiên bản của các thư viện có thể dẫn đến lỗi.\n\n6. **Logs và Ghi nhật ký**: Luôn luôn kiểm tra logs của ứng dụng và dịch vụ để phát hiện lỗi. Dùng CloudWatch để theo dõi logs và tỉnh trạng của ứng dụng.\n\n7. **Scaling**: Lập kế hoạch cho việc mở rộng (autoscaling) nếu bạn dự đoán lưu lượng truy cập lớn. Điều này sẽ giúp hệ thống của bạn hoạt động ổn định hơn khi có lượng yêu cầu tăng.\n\n8. **Hạn chế về Chi phí**: Theo dõi chi phí khi triển khai để tránh bị phát sinh chi phí ngoài dự kiến. AWS có nhiều công cụ có thể giúp bạn theo dõi chi phí.\n\nHy vọng rằng danh sách này giúp bạn tránh những lỗi đã gặp phải trước đây và triển khai thành công mô hình mới trên AWS! Nếu bạn cần thêm thông tin chi tiết hoặc trợ giúp về bất kỳ khía cạnh nào, hãy cho tôi biết.",
+      "evaluation": {
+        "passed": false,
+        "found": [],
+        "missing": [
+          "environment"
+        ],
+        "unexpected_found": [],
+        "token_count": 502
+      },
+      "total_tokens": 818,
+      "latency_ms": 11829
+    }
+  },
+  {
+    "with_memory": {
+      "id": 9,
+      "name": "Token Budget – Long Conversation Trim",
+      "category": "trim/token budget",
+      "mode": "with-memory",
+      "turns": [
+        {
+          "user": "Kể cho tôi về lịch sử trí tuệ nhân tạo từ năm 1950 đến nay.",
+          "response": "Lịch sử trí tuệ nhân tạo (AI) từ năm 1950 đến nay trải qua nhiều giai đoạn quan trọng và có sự phát triển đáng kể. Dưới đây là tóm tắt các mốc thời gian chính:\n\n1. **Thập kỷ 1950**:\n   - Năm 1950, Alan Turing công bố bài viết \"Computing Machinery and Intelligence\", giới thiệu Turing Test như một tiê",
+          "tokens": 744,
+          "latency_ms": 8991
+        },
+        {
+          "user": "Bây giờ giải thích về Deep Learning và các kiến trúc chính.",
+          "response": "Deep Learning (học sâu) là một lĩnh vực con của học máy (machine learning) và trí tuệ nhân tạo (AI), chủ yếu dựa trên việc sử dụng các mạng nơ-ron sâu (deep neural networks) để học từ dữ liệu lớn. Học sâu đã đạt được những thành tựu đáng kể trong nhiều lĩnh vực, bao gồm nhận diện hình ảnh, xử lý ngô",
+          "tokens": 784,
+          "latency_ms": 12096
+        },
+        {
+          "user": "Tiếp tục với Transformer architecture và self-attention mechanism.",
+          "response": "Transformer architecture và cơ chế self-attention là những thành phần quan trọng trong deep learning, đặc biệt trong lĩnh vực xử lý ngôn ngữ tự nhiên (NLP).\n\n### Kiến Trúc Transformer\n\nTransformer được giới thiệu trong bài báo \"Attention Is All You Need\" bởi Vaswani et al. vào năm 2017. Kiến trúc nà",
+          "tokens": 839,
+          "latency_ms": 34779
+        },
+        {
+          "user": "So sánh GPT và BERT về kiến trúc và ứng dụng.",
+          "response": "GPT (Generative Pre-trained Transformer) và BERT (Bidirectional Encoder Representations from Transformers) là hai mô hình nổi bật trong lĩnh vực xử lý ngôn ngữ tự nhiên (NLP), mỗi mô hình có kiến trúc và ứng dụng riêng biệt. Dưới đây là so sánh giữa chúng về kiến trúc và ứng dụng:\n\n### Kiến Trúc\n\n1.",
+          "tokens": 752,
+          "latency_ms": 10840
+        },
+        {
+          "user": "Tóm tắt ngắn gọn toàn bộ cuộc hội thoại này.",
+          "response": "Trong cuộc hội thoại này, chúng ta đã thảo luận về một số chủ đề liên quan đến trí tuệ nhân tạo và deep learning:\n\n1. **Lịch sử trí tuệ nhân tạo**: Đã tóm tắt các giai đoạn phát triển AI từ năm 1950 đến nay, bao gồm các mốc quan trọng như Turing Test, hội thảo Dartmouth, mùa đông AI, sự phát triển c",
+          "tokens": 316,
+          "latency_ms": 6503
+        }
+      ],
+      "check_response": "Trong cuộc hội thoại này, chúng ta đã thảo luận về một số chủ đề liên quan đến trí tuệ nhân tạo và deep learning:\n\n1. **Lịch sử trí tuệ nhân tạo**: Đã tóm tắt các giai đoạn phát triển AI từ năm 1950 đến nay, bao gồm các mốc quan trọng như Turing Test, hội thảo Dartmouth, mùa đông AI, sự phát triển của các hệ thống chuyên gia, và ứng dụng của AI trong đời sống hàng ngày.\n\n2. **Deep Learning**: Giới thiệu về deep learning và các kiến trúc chính, bao gồm mạng nơ-ron đơn giản, mạng nơ-ron tích chập (CNN), RNN, LSTM, mạng nơ-ron chuyển đổi (Transformer), và GANs, cùng với những ứng dụng của deep learning.\n\n3. **Transformer Architecture và Self-Attention**: Giải thích về kiến trúc Transformer và cơ chế self-attention, nhấn mạnh vai trò của chúng trong xử lý ngôn ngữ tự nhiên.\n\n4. **So sánh GPT và BERT**: Đã so sánh hai mô hình GPT và BERT về kiến trúc (unidirectional vs. bidirectional), phương pháp huấn luyện, và ứng dụng trong các tác vụ NLP, với GPT tập trung vào việc tạo văn bản và BERT vào việc phân loại và nhận diện thực thể.\n\nNếu bạn muốn tìm hiểu chi tiết hơn về bất kỳ chủ đề nào trong số này, hãy cho tôi biết!",
+      "evaluation": {
+        "passed": true,
+        "found": [
+          "AI",
+          "Deep Learning"
+        ],
+        "missing": [],
+        "unexpected_found": [],
+        "token_count": 316
+      },
+      "total_tokens": 3435,
+      "latency_ms": 73209
+    },
+    "no_memory": {
+      "id": 9,
+      "name": "Token Budget – Long Conversation Trim",
+      "category": "trim/token budget",
+      "mode": "no-memory",
+      "turns": [
+        {
+          "user": "Kể cho tôi về lịch sử trí tuệ nhân tạo từ năm 1950 đến nay.",
+          "response": "Lịch sử trí tuệ nhân tạo (AI) từ năm 1950 đến nay là một hành trình dài và đầy thú vị, với nhiều bước tiến quan trọng cũng như những thách thức.\n\n### 1950: Khởi đầu\n- **Alan Turing**: Năm 1950, Alan Turing công bố bài báo \"Computing Machinery and Intelligence,\" trong đó ông đề xuất \"Bài kiểm tra Tur",
+          "tokens": 836,
+          "latency_ms": 11163
+        },
+        {
+          "user": "Bây giờ giải thích về Deep Learning và các kiến trúc chính.",
+          "response": "Deep Learning (học sâu) là một nhánh của học máy (machine learning) tập trung vào việc xây dựng và đào tạo các mô hình trí tuệ nhân tạo dựa trên các mạng nơ-ron nhân tạo (artificial neural networks). Nó mô phỏng cách não bộ con người hoạt động để học và phân tích dữ liệu.\n\n### Các khái niệm chính tr",
+          "tokens": 850,
+          "latency_ms": 12656
+        },
+        {
+          "user": "Tiếp tục với Transformer architecture và self-attention mechanism.",
+          "response": "Transformer architecture và cơ chế self-attention đã cách mạng hóa lĩnh vực xử lý ngôn ngữ tự nhiên (NLP) và nhiều lĩnh vực khác. Dưới đây là một cái nhìn tổng quan về cách mà chúng hoạt động và tại sao chúng lại quan trọng.\n\n### 1. Transformer Architecture\n\nTransformer là một kiến trúc được giới th",
+          "tokens": 834,
+          "latency_ms": 10210
+        },
+        {
+          "user": "So sánh GPT và BERT về kiến trúc và ứng dụng.",
+          "response": "GPT (Generative Pre-trained Transformer) và BERT (Bidirectional Encoder Representations from Transformers) là hai mô hình ngôn ngữ mạnh mẽ dựa trên kiến trúc Transformer, nhưng chúng có những khác biệt rõ rệt về kiến trúc và ứng dụng.\n\n### So sánh kiến trúc\n\n1. **Kiến trúc**:\n   - **BERT**: \n     - ",
+          "tokens": 688,
+          "latency_ms": 9077
+        },
+        {
+          "user": "Tóm tắt ngắn gọn toàn bộ cuộc hội thoại này.",
+          "response": "Xin hãy cung cấp nội dung cuộc hội thoại mà bạn muốn tóm tắt, để tôi có thể giúp bạn!",
+          "tokens": 24,
+          "latency_ms": 850
+        }
+      ],
+      "check_response": "Xin hãy cung cấp nội dung cuộc hội thoại mà bạn muốn tóm tắt, để tôi có thể giúp bạn!",
+      "evaluation": {
+        "passed": false,
+        "found": [],
+        "missing": [
+          "AI",
+          "Deep Learning"
+        ],
+        "unexpected_found": [],
+        "token_count": 24
+      },
+      "total_tokens": 3232,
+      "latency_ms": 43956
+    }
+  },
+  {
+    "with_memory": {
+      "id": 10,
+      "name": "Semantic Retrieval – Git FAQ",
+      "category": "semantic retrieval",
+      "mode": "with-memory",
+      "turns": [
+        {
+          "user": "Tôi muốn undo commit cuối cùng trong Git nhưng giữ lại changes.",
+          "response": "Để undo commit cuối cùng trong Git nhưng giữ lại các thay đổi, bạn có thể sử dụng lệnh sau:\n\n```bash\ngit reset --soft HEAD~1\n```\n\nLệnh này sẽ đưa commit cuối cùng về trạng thái chưa được commit, nhưng giữ lại tất cả các thay đổi trong staging area. Sau đó, bạn có thể chỉnh sửa hoặc tạo một commit mớ",
+          "tokens": 83,
+          "latency_ms": 2527
+        },
+        {
+          "user": "Theo kiến thức của bạn, cách làm chính xác là gì?",
+          "response": "Cách làm chính xác để undo commit cuối cùng trong Git mà vẫn giữ lại các thay đổi là sử dụng lệnh:\n\n```bash\ngit reset --soft HEAD~1\n```\n\nLệnh này sẽ đưa commit cuối cùng về trạng thái chưa được commit, nhưng vẫn giữ lại tất cả các thay đổi trong staging area. Sau đó, bạn có thể chỉnh sửa hoặc tạo mộ",
+          "tokens": 110,
+          "latency_ms": 2709
+        }
+      ],
+      "check_response": "Cách làm chính xác để undo commit cuối cùng trong Git mà vẫn giữ lại các thay đổi là sử dụng lệnh:\n\n```bash\ngit reset --soft HEAD~1\n```\n\nLệnh này sẽ đưa commit cuối cùng về trạng thái chưa được commit, nhưng vẫn giữ lại tất cả các thay đổi trong staging area. Sau đó, bạn có thể chỉnh sửa hoặc tạo một commit mới với các thay đổi đó.\n\nNếu bạn có thêm câu hỏi nào khác về Git hay phát triển phần mềm, đừng ngần ngại hỏi nhé!",
+      "evaluation": {
+        "passed": true,
+        "found": [
+          "reset",
+          "soft"
+        ],
+        "missing": [],
+        "unexpected_found": [],
+        "token_count": 110
+      },
+      "total_tokens": 193,
+      "latency_ms": 5236
+    },
+    "no_memory": {
+      "id": 10,
+      "name": "Semantic Retrieval – Git FAQ",
+      "category": "semantic retrieval",
+      "mode": "no-memory",
+      "turns": [
+        {
+          "user": "Tôi muốn undo commit cuối cùng trong Git nhưng giữ lại changes.",
+          "response": "Để **undo** commit cuối cùng trong Git mà vẫn giữ lại các thay đổi (changes) trong staging area, bạn có thể sử dụng lệnh sau:\n\n```bash\ngit reset --soft HEAD~1\n```\n\nLệnh này sẽ di chuyển HEAD về commit trước đó mà không xóa các thay đổi trong staging area, vì vậy bạn có thể tiếp tục chỉnh sửa hoặc co",
+          "tokens": 200,
+          "latency_ms": 3043
+        },
+        {
+          "user": "Theo kiến thức của bạn, cách làm chính xác là gì?",
+          "response": "Cách làm chính xác phụ thuộc vào ngữ cảnh và lĩnh vực cụ thể mà bạn đang đề cập. Dưới đây là một số ví dụ về cách làm chính xác trong các lĩnh vực khác nhau:\n\n1. **Nấu ăn**: Để làm một món ăn ngon, bạn cần phải tuân theo công thức chính xác, sử dụng nguyên liệu đúng tỷ lệ và tuân theo thời gian nấu ",
+          "tokens": 264,
+          "latency_ms": 3870
+        }
+      ],
+      "check_response": "Cách làm chính xác phụ thuộc vào ngữ cảnh và lĩnh vực cụ thể mà bạn đang đề cập. Dưới đây là một số ví dụ về cách làm chính xác trong các lĩnh vực khác nhau:\n\n1. **Nấu ăn**: Để làm một món ăn ngon, bạn cần phải tuân theo công thức chính xác, sử dụng nguyên liệu đúng tỷ lệ và tuân theo thời gian nấu quy định.\n\n2. **Khoa học**: Trong thí nghiệm, cách làm chính xác bao gồm việc làm theo quy trình chi tiết, ghi chép kết quả một cách cẩn thận và lặp lại thử nghiệm để đảm bảo tính chính xác và độ tin cậy.\n\n3. **Lập trình**: Để viết mã chính xác, bạn cần phải hiểu ngôn ngữ lập trình, cấu trúc dữ liệu và thuật toán, đồng thời kiểm tra và gỡ lỗi mã để đảm bảo không có lỗi.\n\n4. **Học tập**: Cách học chính xác đòi hỏi việc nắm vững kiến thức lý thuyết, áp dụng thực hành và kiểm tra kiến thức thường xuyên để củng cố.\n\nNếu bạn có một ví dụ cụ thể nào mà bạn muốn biết về cách làm chính xác, hãy cho tôi biết!",
+      "evaluation": {
+        "passed": false,
+        "found": [],
+        "missing": [
+          "reset",
+          "soft"
+        ],
+        "unexpected_found": [],
+        "token_count": 264
+      },
+      "total_tokens": 464,
+      "latency_ms": 6913
+    }
+  }
+]

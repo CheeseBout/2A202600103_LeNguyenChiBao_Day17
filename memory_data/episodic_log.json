@@ -1,0 +1,18 @@
+[
+  {
+    "id": "27a5b60a",
+    "timestamp": "2026-04-24T12:39:58.126820",
+    "task": "Tôi muốn undo commit cuối cùng trong Git nhưng giữ lại changes.",
+    "trajectory": "Retrieved memory, generated response",
+    "outcome": "Để undo commit cuối cùng trong Git nhưng giữ lại các thay đổi, bạn có thể sử dụng lệnh sau:\n\n```bash\ngit reset --soft HEAD~1\n```\n\nLệnh này sẽ đưa commit cuối cùng về trạng thái chưa được commit, nhưng",
+    "reflection": "Facts extracted: none"
+  },
+  {
+    "id": "0c5536ae",
+    "timestamp": "2026-04-24T12:40:00.833509",
+    "task": "Theo kiến thức của bạn, cách làm chính xác là gì?",
+    "trajectory": "Retrieved memory, generated response",
+    "outcome": "Cách làm chính xác để undo commit cuối cùng trong Git mà vẫn giữ lại các thay đổi là sử dụng lệnh:\n\n```bash\ngit reset --soft HEAD~1\n```\n\nLệnh này sẽ đưa commit cuối cùng về trạng thái chưa được commit",
+    "reflection": "Facts extracted: none"
+  }
+]
